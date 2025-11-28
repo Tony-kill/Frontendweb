@@ -1,0 +1,203 @@
+{
+  "Products": {
+    "description": "Auto imported from components/Products.vue"
+  },
+  "CartTableOder": {
+    "description": "Auto imported from components/cart/TableOder.vue"
+  },
+  "AccountChangePassword": {
+    "description": "Auto imported from components/account/ChangePassword.vue"
+  },
+  "AccountEditProfile": {
+    "description": "Auto imported from components/account/EditProfile.vue"
+  },
+  "AccountProfile": {
+    "description": "Auto imported from components/account/Profile.vue"
+  },
+  "AccountTabAccount": {
+    "description": "Auto imported from components/account/TabAccount.vue"
+  },
+  "AccountUserChart": {
+    "description": "Auto imported from components/account/UserChart.vue"
+  },
+  "AdminContent": {
+    "description": "Auto imported from components/admin/Content.vue"
+  },
+  "Carousel": {
+    "description": "Auto imported from components/carousel/Carousel.vue"
+  },
+  "Comment": {
+    "description": "Auto imported from components/comment/Comment.vue"
+  },
+  "ContactForm": {
+    "description": "Auto imported from components/contact/ContactForm.vue"
+  },
+  "Footer": {
+    "description": "Auto imported from components/footer/Footer.vue"
+  },
+  "Header": {
+    "description": "Auto imported from components/header/Header.vue"
+  },
+  "Hero": {
+    "description": "Auto imported from components/hero/Hero.vue"
+  },
+  "HeroSubHero": {
+    "description": "Auto imported from components/hero/SubHero.vue"
+  },
+  "ModalBillingInfo": {
+    "description": "Auto imported from components/modal/BillingInfo.vue"
+  },
+  "ModalCheckout": {
+    "description": "Auto imported from components/modal/Checkout.vue"
+  },
+  "ModalLogin": {
+    "description": "Auto imported from components/modal/Login.vue"
+  },
+  "ModalQuickView": {
+    "description": "Auto imported from components/modal/QuickView.vue"
+  },
+  "ModalSignup": {
+    "description": "Auto imported from components/modal/Signup.vue"
+  },
+  "ModalWishList": {
+    "description": "Auto imported from components/modal/WishList.vue"
+  },
+  "Menu": {
+    "description": "Auto imported from components/menu/Menu.vue"
+  },
+  "ModalsearchListOne": {
+    "description": "Auto imported from components/modalsearch/ListOne.vue"
+  },
+  "ModalsearchModalSearch": {
+    "description": "Auto imported from components/modalsearch/ModalSearch.vue"
+  },
+  "ModalsearchOneProduct": {
+    "description": "Auto imported from components/modalsearch/OneProduct.vue"
+  },
+  "OrderItemOrder": {
+    "description": "Auto imported from components/order/ItemOrder.vue"
+  },
+  "OrderTabOrder": {
+    "description": "Auto imported from components/order/TabOrder.vue"
+  },
+  "ProductsListContainer": {
+    "description": "Auto imported from components/products_list/ProductsListContainer.vue"
+  },
+  "Radio": {
+    "description": "Auto imported from components/radio/Radio.vue"
+  },
+  "Search": {
+    "description": "Auto imported from components/search/Search.vue"
+  },
+  "SubheaderDropProfile": {
+    "description": "Auto imported from components/subheader/DropProfile.vue"
+  },
+  "Subheader": {
+    "description": "Auto imported from components/subheader/Subheader.vue"
+  },
+  "TabProduct": {
+    "description": "Auto imported from components/tab/TabProduct.vue"
+  },
+  "WishlistTableWishlist": {
+    "description": "Auto imported from components/wishlist/TableWishlist.vue"
+  },
+  "AdminChartLineChart": {
+    "description": "Auto imported from components/admin/chart/LineChart.vue"
+  },
+  "AdminChartPieChart": {
+    "description": "Auto imported from components/admin/chart/PieChart.vue"
+  },
+  "AdminContactTableContact": {
+    "description": "Auto imported from components/admin/contact/TableContact.vue"
+  },
+  "AdminDashboardLayout": {
+    "description": "Auto imported from components/admin/dashboard/Layout.vue"
+  },
+  "AdminDocsSnippet": {
+    "description": "Auto imported from components/admin/docs/Snippet.vue"
+  },
+  "AdminOrdersModalDetail": {
+    "description": "Auto imported from components/admin/orders/ModalDetail.vue"
+  },
+  "AdminOrdersTableOrder": {
+    "description": "Auto imported from components/admin/orders/TableOrder.vue"
+  },
+  "AdminOrdersTabOrder": {
+    "description": "Auto imported from components/admin/orders/TabOrder.vue"
+  },
+  "AdminProductsAddProduct": {
+    "description": "Auto imported from components/admin/products/AddProduct.vue"
+  },
+  "AdminProductsEditProduct": {
+    "description": "Auto imported from components/admin/products/EditProduct.vue"
+  },
+  "AdminProductsTableProduct": {
+    "description": "Auto imported from components/admin/products/TableProduct.vue"
+  },
+  "AdminRecycelbinBinProduct": {
+    "description": "Auto imported from components/admin/recycelbin/BinProduct.vue"
+  },
+  "AdminRecycelbinBinTab": {
+    "description": "Auto imported from components/admin/recycelbin/BinTab.vue"
+  },
+  "AdminRecycelbinBinUser": {
+    "description": "Auto imported from components/admin/recycelbin/BinUser.vue"
+  },
+  "AdminUsersTableUser": {
+    "description": "Auto imported from components/admin/users/TableUser.vue"
+  },
+  "AdminDashboardProviderOverlay": {
+    "description": "Auto imported from components/admin/dashboard/provider/Overlay.vue"
+  },
+  "AdminDashboardProvider": {
+    "description": "Auto imported from components/admin/dashboard/provider/Provider.vue"
+  },
+  "AdminDashboardSidenavigationHeader": {
+    "description": "Auto imported from components/admin/dashboard/sidenavigation/Header.vue"
+  },
+  "AdminDashboardSidenavigation": {
+    "description": "Auto imported from components/admin/dashboard/sidenavigation/Index.vue"
+  },
+  "AdminDashboardSidenavigationItem": {
+    "description": "Auto imported from components/admin/dashboard/sidenavigation/Item.vue"
+  },
+  "AdminDashboardSidenavigationItems": {
+    "description": "Auto imported from components/admin/dashboard/sidenavigation/Items.vue"
+  },
+  "AdminDashboardTopnavigation": {
+    "description": "Auto imported from components/admin/dashboard/topnavigation/Index.vue"
+  },
+  "AdminDocsIconsFileIcon": {
+    "description": "Auto imported from components/admin/docs/icons/FileIcon.vue"
+  },
+  "AdminDocsIconsFolderIcon": {
+    "description": "Auto imported from components/admin/docs/icons/FolderIcon.vue"
+  },
+  "AdminDocsIconsVueIcon": {
+    "description": "Auto imported from components/admin/docs/icons/VueIcon.vue"
+  },
+  "AdminDashboardSidenavigationIconsContact": {
+    "description": "Auto imported from components/admin/dashboard/sidenavigation/icons/Contact.vue"
+  },
+  "AdminDashboardSidenavigationIconsDocumentation": {
+    "description": "Auto imported from components/admin/dashboard/sidenavigation/icons/Documentation.vue"
+  },
+  "AdminDashboardSidenavigationIconsMedias": {
+    "description": "Auto imported from components/admin/dashboard/sidenavigation/icons/Medias.vue"
+  },
+  "AdminDashboardSidenavigationIconsRecycleBin": {
+    "description": "Auto imported from components/admin/dashboard/sidenavigation/icons/RecycleBin.vue"
+  },
+  "AdminDashboardSidenavigationIconsServers": {
+    "description": "Auto imported from components/admin/dashboard/sidenavigation/icons/Servers.vue"
+  },
+  "AdminDashboardSidenavigationIconsSettings": {
+    "description": "Auto imported from components/admin/dashboard/sidenavigation/icons/Settings.vue"
+  },
+  "AdminDashboardSidenavigationIconsTerminal": {
+    "description": "Auto imported from components/admin/dashboard/sidenavigation/icons/Terminal.vue"
+  },
+  "AdminDashboardSidenavigationIconsUsers": {
+    "description": "Auto imported from components/admin/dashboard/sidenavigation/icons/Users.vue"
+  }
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "name": "about",
+    "path": "/about",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\about\\\\index.vue",
+    "chunkName": "pages/about/index",
+    "_name": "_044fc86a"
+  },
+  {
+    "name": "account",
+    "path": "/account",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\account\\\\index.vue",
+    "chunkName": "pages/account/index",
+    "_name": "_3d3de68a"
+  },
+  {
+    "name": "admin",
+    "path": "/admin",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\admin\\\\index.vue",
+    "chunkName": "pages/admin/index",
+    "_name": "_d0064930"
+  },
+  {
+    "name": "cart",
+    "path": "/cart",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\cart\\\\index.vue",
+    "chunkName": "pages/cart/index",
+    "_name": "_b5f4e206"
+  },
+  {
+    "name": "contact",
+    "path": "/contact",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\contact\\\\index.vue",
+    "chunkName": "pages/contact/index",
+    "_name": "_1bf0a6b7"
+  },
+  {
+    "name": "order",
+    "path": "/order",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\order\\\\index.vue",
+    "chunkName": "pages/order/index",
+    "_name": "_4be53209"
+  },
+  {
+    "name": "search",
+    "path": "/search",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\search\\\\index.vue",
+    "chunkName": "pages/search/index",
+    "_name": "_3cb23eb5"
+  },
+  {
+    "name": "wishlist",
+    "path": "/wishlist",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\wishlist\\\\index.vue",
+    "chunkName": "pages/wishlist/index",
+    "_name": "_3aa2d9b8"
+  },
+  {
+    "name": "admin-contact",
+    "path": "/admin/contact",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\admin\\\\contact\\\\index.vue",
+    "chunkName": "pages/admin/contact/index",
+    "_name": "_339e938c"
+  },
+  {
+    "name": "admin-orders",
+    "path": "/admin/orders",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\admin\\\\orders\\\\index.vue",
+    "chunkName": "pages/admin/orders/index",
+    "_name": "_418fa43a"
+  },
+  {
+    "name": "admin-products",
+    "path": "/admin/products",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\admin\\\\products\\\\index.vue",
+    "chunkName": "pages/admin/products/index",
+    "_name": "_5d914284"
+  },
+  {
+    "name": "admin-recyclebin",
+    "path": "/admin/recyclebin",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\admin\\\\recyclebin\\\\index.vue",
+    "chunkName": "pages/admin/recyclebin/index",
+    "_name": "_7d5bde58"
+  },
+  {
+    "name": "admin-users",
+    "path": "/admin/users",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\admin\\\\users\\\\index.vue",
+    "chunkName": "pages/admin/users/index",
+    "_name": "_90409db8"
+  },
+  {
+    "name": "admin-products-add",
+    "path": "/admin/products/add",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\admin\\\\products\\\\add\\\\index.vue",
+    "chunkName": "pages/admin/products/add/index",
+    "_name": "_122c6fcf"
+  },
+  {
+    "name": "product_detail-id",
+    "path": "/product_detail/:id?",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\product_detail\\\\_id.vue",
+    "chunkName": "pages/product_detail/_id",
+    "_name": "_36f72784"
+  },
+  {
+    "name": "index",
+    "path": "/",
+    "component": "C:\\\\Users\\\\Admin\\\\Downloads\\\\Code_co_lo_hong\\\\Code_co_lo_hong\\\\frontend_NuxtJS\\\\frontend_NuxtJS\\\\pages\\\\index.vue",
+    "chunkName": "pages/index",
+    "_name": "_57a10846"
+  }
+]
